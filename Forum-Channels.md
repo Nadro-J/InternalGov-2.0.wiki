@@ -37,3 +37,21 @@ Note: Tags help label specific posts/referendums.
 
 You can choose between List View and Gallery View as the default layout for your forum channel. Gallery View tends to work better for media-focused forum channels, whereas List View works better for text-based discussions.  
 ![](https://i.imgur.com/eBIU2qT.png)
+
+### How To Search For A Forum Post
+
+Looking for a specific discussion in a forum channel? You can search for the post using the forum channel’s dedicated search bar!
+
+First, go to your server’s channel list and find the forum channel with the post that you want to search for.
+
+Then, in the search bar at the top of the page, input the key word or phase of the post title you’re looking for. The search bar will show results that match with your searched word.  
+![](https://i.imgur.com/8yuuWAo.png)
+
+### Filtering Posts With Tags
+
+In a forum channel’s posts, specific tags can be associated with certain posts to help organize your forum channel and the numerous different posts under one discussion topic.
+
+You can filter posts in a forum channel by selecting tags. Forum channel posts can have numerous tags, so you can filter posts further by selecting multiple tags.  
+![](https://i.imgur.com/rX1c6Eo.png)
+
+[Source](https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ)
